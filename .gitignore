@@ -1,3 +1,14 @@
+# Python environment
 venv/
 __pycache__/
 *.pyc
+
+# Backup scripts
+*_backup.py
+broker_scraper_step21_backup.py
+
+# Testing scripts
+check_boundary.py
+
+# Generated output files
+output/
